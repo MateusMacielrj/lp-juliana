@@ -1,0 +1,28 @@
+.footer {
+  background: #2d5a3d;
+  color: white;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 1.5rem 0;
+  
+  }
+
+  .footer p {
+    font-size: 0.9rem;
+  }
+}

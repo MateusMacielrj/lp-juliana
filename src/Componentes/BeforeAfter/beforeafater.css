@@ -1,0 +1,85 @@
+.before-after {
+  padding: 4rem 0;
+  background: #ffffff;
+}
+
+.before-after .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.before-after h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #2d5a3d;
+  margin-bottom: 3rem;
+}
+
+.before-after-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 3rem;
+}
+
+.before-after-item {
+  background: linear-gradient(135deg, #f8fdf8 0%, #e8f5e8 100%);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.before-after-item h3 {
+  font-size: 1.3rem;
+  color: #2d5a3d;
+  margin-bottom: 1.5rem;
+}
+
+.comparison {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.before,
+.after {
+  position: relative;
+  flex: 1;
+}
+
+.before img,
+.after img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.label {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(45, 90, 61, 0.9);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .before-after-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .before-after h2 {
+    font-size: 2rem;
+  }
+}
